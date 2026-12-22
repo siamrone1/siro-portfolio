@@ -1,0 +1,40 @@
+{
+  "name": "Alex Morgan",
+  "shortName": "Alex Morgan",
+  "firstName": "Alex",
+  "title": "Independent digital designer & creative developer",
+  "tagline": "Independent digital designer & creative developer turning thoughtful ideas into useful, beautiful experiences.",
+  "bio": "I partner with people who care about what they put into the world. Together, we make digital products feel clear, considered, and a little more human.",
+  "bioLong": "My work lives at the intersection of clear thinking and careful making. I enjoy finding the simplest way to express a complex idea, and then sweating the details that make it feel effortless.",
+  "email": "hello@example.com",
+  "location": "Brooklyn, NY · Working everywhere",
+  "availability": "Available for select projects",
+  "cv": "assets/documents/alex-morgan-cv.txt",
+  "portrait": "assets/images/portrait.svg",
+  "stats": [
+    { "value": "08+", "label": "Years making" },
+    { "value": "24", "label": "Projects shaped" },
+    { "value": "12", "label": "Good collaborators" }
+  ],
+  "skills": [
+    { "group": "Digital craft", "icon": "✳", "items": [{ "name": "Product design", "level": 92 }, { "name": "Creative development", "level": 86 }, { "name": "Design systems", "level": 89 }, { "name": "Prototyping", "level": 90 }] },
+    { "group": "Tools of the trade", "icon": "⌘", "items": [{ "name": "Figma", "level": 94 }, { "name": "HTML / CSS", "level": 91 }, { "name": "JavaScript", "level": 80 }, { "name": "Framer", "level": 84 }] },
+    { "group": "How I work", "icon": "✦", "items": [{ "name": "Creative direction", "level": 88 }, { "name": "Art direction", "level": 85 }, { "name": "Storytelling", "level": 91 }, { "name": "Collaboration", "level": 96 }] }
+  ],
+  "services": [
+    { "number": "01", "icon": "◈", "title": "Digital product design", "description": "From first principles to final polish, I make products feel intuitive, distinctive, and ready for real life.", "tags": ["Product strategy", "UX / UI", "Prototyping"] },
+    { "number": "02", "icon": "✳", "title": "Websites & experiences", "description": "Expressive, responsive websites with thoughtful details and the performance to match.", "tags": ["Art direction", "Web design", "Development"] },
+    { "number": "03", "icon": "⌘", "title": "Creative partnership", "description": "An extra pair of curious hands for teams shaping something new, complex, or just a bit stuck.", "tags": ["Design systems", "Creative direction", "Workshops"] }
+  ],
+  "experience": [
+    { "type": "Work", "date": "2022 — Now", "title": "Independent Designer & Developer", "organization": "Studio Morgan · Brooklyn, NY", "description": "Partnering with ambitious teams to shape digital products, brand experiences, and the systems behind them." },
+    { "type": "Work", "date": "2019 — 2022", "title": "Senior Product Designer", "organization": "Northstar Digital · New York, NY", "description": "Led product design across a growing suite of tools, bringing clarity and craft to complex workflows." },
+    { "type": "Education", "date": "2015 — 2019", "title": "BFA, Communication Design", "organization": "School of Visual Arts · New York, NY", "description": "Focused on interaction, visual systems, and how design can make the complicated feel simple." }
+  ],
+  "socials": {
+    "linkedin": "https://www.linkedin.com/",
+    "github": "https://github.com/",
+    "dribbble": "https://dribbble.com/"
+  },
+  "contactEndpoint": ""
+}

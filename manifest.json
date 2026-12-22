@@ -1,0 +1,12 @@
+{
+  "name": "Alex Morgan — Digital Designer & Developer",
+  "short_name": "Alex Morgan",
+  "description": "Thoughtful digital experiences, crafted with clarity and care.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080b14",
+  "theme_color": "#080b14",
+  "icons": [
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "stillwater",
+    "title": "Stillwater",
+    "category": "Product design",
+    "categoryKey": "product",
+    "description": "A calmer way to understand your money. A friendly finance companion that makes the everyday feel a little less overwhelming.",
+    "image": "assets/images/project-stillwater.svg",
+    "alt": "Stillwater finance app interface concept",
+    "year": "2025",
+    "featured": true,
+    "technologies": ["Product strategy", "UX / UI", "Prototyping"],
+    "demo": "",
+    "source": ""
+  },
+  {
+    "id": "fieldnotes",
+    "title": "Fieldnotes",
+    "category": "Web experience",
+    "categoryKey": "web",
+    "description": "A digital home for a small-batch journal maker, built around tactile details and a slower kind of storytelling.",
+    "image": "assets/images/project-fieldnotes.svg",
+    "alt": "Fieldnotes journal brand website concept",
+    "year": "2024",
+    "featured": true,
+    "technologies": ["Art direction", "Web design", "Development"],
+    "demo": "",
+    "source": ""
+  },
+  {
+    "id": "common-ground",
+    "title": "Common Ground",
+    "category": "Brand & digital",
+    "categoryKey": "brand",
+    "description": "A new identity and community platform connecting neighborhood gardens with the people who grow them.",
+    "image": "assets/images/project-common-ground.svg",
+    "alt": "Common Ground community identity concept",
+    "year": "2024",
+    "featured": true,
+    "technologies": ["Brand identity", "Design system", "Web design"],
+    "demo": "",
+    "source": ""
+  },
+  {
+    "id": "little-weather",
+    "title": "Little Weather",
+    "category": "Product design",
+    "categoryKey": "product",
+    "description": "A pocket-sized weather app that trades doom-scrolling forecasts for useful context and a more human voice.",
+    "image": "assets/images/project-weather.svg",
+    "alt": "Little Weather mobile app interface concept",
+    "year": "2023",
+    "featured": false,
+    "technologies": ["Product design", "Interaction", "Visual design"],
+    "demo": "",
+    "source": ""
+  }
+]

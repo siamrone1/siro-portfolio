@@ -1,0 +1,12 @@
+.js-ready .reveal{opacity:0;transform:translateY(15px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+.js-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
+.hero-orbit{animation:orbit-drift 16s ease-in-out infinite alternate}
+.orbit-two{animation-duration:20s;animation-direction:alternate-reverse}
+.hero-glow{animation:glow-breathe 7s ease-in-out infinite alternate}
+.note-top{animation:float-note 6s ease-in-out infinite}.note-bottom{animation:float-note 7s ease-in-out infinite reverse}
+.status-dot{animation:status-breathe 2.8s ease-in-out infinite}
+@keyframes orbit-drift{from{transform:rotate(-26deg) scale(1)}to{transform:rotate(-19deg) scale(1.04)}}
+@keyframes glow-breathe{from{opacity:.7;transform:scale(.94)}to{opacity:1;transform:scale(1.05)}}
+@keyframes float-note{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes status-breathe{0%,100%{box-shadow:0 0 8px rgba(101,220,163,.36)}50%{box-shadow:0 0 16px rgba(101,220,163,.7)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js-ready .reveal{opacity:1;transform:none}}

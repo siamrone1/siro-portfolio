@@ -1,0 +1,27 @@
+ALEX MORGAN
+Independent Digital Designer & Creative Developer
+Brooklyn, NY · hello@example.com
+
+PROFILE
+Independent digital designer and creative developer making thoughtful,
+useful digital experiences. This is an editable sample CV; replace it with
+your own accurate information before publishing.
+
+EXPERIENCE
+Independent Designer & Developer — Studio Morgan
+2022–Present
+Partner with teams to shape digital products, brand experiences, and systems.
+
+Senior Product Designer — Northstar Digital
+2019–2022
+Led product design across a growing suite of digital tools.
+
+EDUCATION
+BFA, Communication Design — School of Visual Arts
+2015–2019
+
+SKILLS
+Product design, creative development, design systems, prototyping,
+creative direction, HTML, CSS, JavaScript, Figma
+
+Replace this example with your own CV before sharing the portfolio.
